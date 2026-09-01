@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import profile from './assets/profile.webp'
 import './App.css'
 
 const navLinks = [
@@ -189,14 +190,24 @@ function App() {
               </p>
               <span className="about-note">let&apos;s build &amp; design ✦</span>
             </div>
-            <div className="skill-tags reveal">
-              <span className="skill-tag design">UI/UX Design</span>
-              <span className="skill-tag dev">Backend Dev</span>
-              <span className="skill-tag design">Graphic Design</span>
-              <span className="skill-tag dev">Web App</span>
-              <span className="skill-tag hardware">Embedded</span>
-              <span className="skill-tag misc">Game Dev</span>
-              <span className="skill-tag misc">Illustration</span>
+            <div className="about-side reveal">
+              <div className="about-portrait">
+                <img
+                  src={profile}
+                  alt="Portrait of Evan Mahardika"
+                  loading="lazy"
+                />
+                <span className="portrait-sticker">hello, I&apos;m Evan ✦</span>
+              </div>
+              <div className="skill-tags">
+                <span className="skill-tag design">UI/UX Design</span>
+                <span className="skill-tag dev">Backend Dev</span>
+                <span className="skill-tag design">Graphic Design</span>
+                <span className="skill-tag dev">Web App</span>
+                <span className="skill-tag hardware">Embedded</span>
+                <span className="skill-tag misc">Game Dev</span>
+                <span className="skill-tag misc">Illustration</span>
+              </div>
             </div>
           </div>
         </div>

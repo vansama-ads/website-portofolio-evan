@@ -402,10 +402,55 @@
   color: var(--tag-misc);
 }
 
+.about-side {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about-portrait {
+  position: relative;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transform: rotate(1.5deg);
+}
+
+.about-portrait img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.portrait-sticker {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  font-family: var(--hand);
+  font-size: 1.5rem;
+  color: #fff;
+  background: var(--ink);
+  padding: 6px 14px;
+  border-radius: 999px;
+  transform: rotate(-3deg);
+  box-shadow: var(--shadow-lg);
+}
+
 @media (max-width: 840px) {
   .about-grid {
     grid-template-columns: 1fr;
     gap: 36px;
+  }
+  .about-side {
+    flex-direction: column-reverse;
+  }
+  .about-portrait {
+    transform: none;
+    max-width: 420px;
   }
 }
 
