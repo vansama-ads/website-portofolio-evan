@@ -39,7 +39,7 @@ export function CertificatesPage({ onNavigate }: CertificatesPageProps) {
   const [isDragging, setIsDragging] = useState(false)
   const [phase, setPhase] = useState<DealPhase>(() =>
     typeof window !== 'undefined' &&
-    window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
       ? 'done'
       : 'hidden'
   )
@@ -492,9 +492,9 @@ export function CertificatesPage({ onNavigate }: CertificatesPageProps) {
                     series === 'ALL'
                       ? allItems.length
                       : allItems.filter(
-                          (item) =>
-                            item.series.toUpperCase() === series.toUpperCase()
-                        ).length
+                        (item) =>
+                          item.series.toUpperCase() === series.toUpperCase()
+                      ).length
                   setSelectedSeries(series)
                   triggerDeal(340, nextCount)
                 }}
@@ -650,8 +650,8 @@ export function CertificatesPage({ onNavigate }: CertificatesPageProps) {
                   onClick={() => {
                     const prev =
                       filteredItems[
-                        (selectedIndex - 1 + filteredItems.length) %
-                          filteredItems.length
+                      (selectedIndex - 1 + filteredItems.length) %
+                      filteredItems.length
                       ]
                     setSelectedCert(prev)
                   }}
