@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" width="960" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F0EA"/>
+      <stop offset="100%" stop-color="#E3E0D7"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="720" fill="url(#bg)"/>
+  
+        <rect x="64" y="64" width="832" height="592" rx="18" fill="none" stroke="#14130E" stroke-opacity="0.08" stroke-width="1.5"/>
+        <circle cx="680" cy="240" r="140" fill="#14130E" fill-opacity="0.12"/>
+        <circle cx="680" cy="240" r="78" fill="none" stroke="#14130E" stroke-opacity="0.18" stroke-width="1.2"/>
+        <line x1="64" y1="510" x2="896" y2="510" stroke="#14130E" stroke-opacity="0.10" stroke-width="1"/>
+        
+  <text x="88" y="128" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.4" fill="#14130E" fill-opacity="0.45">PORTFOLIO · 2026</text>
+  <text x="88" y="576" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2" fill="#14130E">EVANSM</text>
+  <text x="88" y="614" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="500" fill="#14130E" fill-opacity="0.52">Digital Designer · Sidoarjo, Indonesia</text>
+</svg>

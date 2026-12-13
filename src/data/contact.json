@@ -1,0 +1,38 @@
+{
+  "intro": "Get in touch or download my professional credentials.",
+  "location": "SIDOARJO, EAST JAVA, INDONESIA",
+  "email": "evans.mahardika12@gmail.com",
+  "phoneDisplay": "085876335559",
+  "whatsappUrl": "https://wa.me/6285876335559",
+  "channels": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/evansatria/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/kitsuto_design"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/vansama-ads"
+    }
+  ],
+  "cv": {
+    "title": "Curriculum Vitae",
+    "description": "Download my updated CV to view my complete academic background and job qualifications.",
+    "backdropImage": "/images/contact-visual.svg",
+    "files": [
+      {
+        "label": "ATS",
+        "url": "/cv/evan-satria-cv-ats.pdf",
+        "fileName": "Evan-Satria-CV-ATS.pdf"
+      },
+      {
+        "label": "Creative",
+        "url": "/cv/evan-satria-cv-creative.pdf",
+        "fileName": "Evan-Satria-CV-Creative.pdf"
+      }
+    ]
+  }
+}
